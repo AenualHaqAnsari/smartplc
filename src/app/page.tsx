@@ -6,8 +6,32 @@ import SiteFooter from "@/components/site/SiteFooter";
 export const metadata: Metadata = {
   title: "SmartPLC Solutions | Industrial Automation & AI Solutions",
   description:
-    "Industrial automation products, PLC programming, SCADA and HMI integration, machine automation, engineering services and AI automation solutions.",
+    "PLC, HMI, SCADA, VFD, servo and complete industrial automation solutions.",
   alternates: { canonical: "/" },
+
+  openGraph: {
+    type: "website",
+    title: "SmartPLC Solutions | Industrial Automation & AI Solutions",
+    description:
+      "PLC, HMI, SCADA, VFD, servo and complete industrial automation solutions.",
+    url: "https://smartplcsolutions.com/",
+    images: [
+      {
+        url: "https://smartplcsolutions.com/og-smart-plc-v2.png",
+        width: 1200,
+        height: 630,
+        alt: "SmartPLC Solutions - Industrial Automation and AI Solutions",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "SmartPLC Solutions | Industrial Automation & AI Solutions",
+    description:
+      "PLC, HMI, SCADA, VFD, servo and complete industrial automation solutions.",
+    images: ["https://smartplcsolutions.com/og-smart-plc-v2.png"],
+  },
 };
 
 const categories = [
