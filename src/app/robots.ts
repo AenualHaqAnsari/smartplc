@@ -1,38 +1,52 @@
-import type { MetadataRoute } from "next";
+
+import type { MetadataRoute } from 'next'
 
 export default function robots(): MetadataRoute.Robots {
-  const siteUrl = (
-    process.env.NEXT_PUBLIC_SITE_URL ||
-    "https://smartplcsolutions.com"
-  ).replace(/\/$/, "");
-
-  const disallow = [
-    "/admin/",
-    "/account/",
-    "/cart",
-    "/checkout",
-    "/order-confirmation/",
-    "/api/",
-  ];
-
   return {
     rules: [
       {
-        userAgent: "Googlebot",
-        allow: "/",
-        disallow,
+        userAgent: 'Googlebot',
+        allow: [
+          '/',
+          '/api/merchant/products.xml',
+        ],
+        disallow: [
+          '/admin/',
+          '/account/',
+          '/cart',
+          '/checkout',
+          '/order-confirmation/',
+          '/api/',
+        ],
       },
       {
-        userAgent: "Googlebot-Image",
-        allow: "/",
-        disallow,
+        userAgent: 'Googlebot-Image',
+        allow: [
+          '/',
+          '/api/admin/products/',
+        ],
+        disallow: [
+          '/admin/',
+          '/account/',
+          '/cart',
+          '/checkout',
+          '/order-confirmation/',
+          '/api/',
+        ],
       },
       {
-        userAgent: "*",
-        allow: "/",
-        disallow,
+        userAgent: '*',
+        allow: '/',
+        disallow: [
+          '/admin/',
+          '/account/',
+          '/cart',
+          '/checkout',
+          '/order-confirmation/',
+          '/api/',
+        ],
       },
     ],
-    sitemap: `${siteUrl}/sitemap.xml`,
-  };
+    sitemap: 'https://smartplcsolutions.com/sitemap.xml',
+  }
 }

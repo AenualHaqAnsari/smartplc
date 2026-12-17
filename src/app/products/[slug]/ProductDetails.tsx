@@ -1042,25 +1042,6 @@ variantName:
 
               </div>
 
-              {/* Product Features - bottom */}
-
-              <div className="mt-8 grid grid-cols-2 gap-4 border-t border-[#e2e8f0] pt-6 text-center text-[10px] uppercase tracking-[0.12em] text-[#777064]">
-
-                <div>
-                  <span className="mb-1 block text-[#0877b9]">
-                    Handcrafted
-                  </span>
-                  Historical-inspired workmanship
-                </div>
-
-                <div>
-                  <span className="mb-1 block text-[#0877b9]">
-                    Custom Available
-                  </span>
-                  Selected products
-                </div>
-
-              </div>
 
             </div>
             {/* Write a Review */}
